@@ -1,0 +1,5 @@
+﻿Dobos torta;12000
+Eszterházy torta;9500
+Csokoládé torta;8000
+Somlói galuska;10000
+Tiramisu;9200
